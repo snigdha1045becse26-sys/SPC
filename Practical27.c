@@ -10,6 +10,6 @@ int main(void) {
     total.inches=d1.inches+d2.inches;
     total.feet += total.inches/12;
     total.inches %= 12;
-    printf("Total = %d feet %d inches\\n",total.feet,total.inches);
+    printf("Total = %d feet %d inches\n",total.feet,total.inches);
     return 0;
 }
