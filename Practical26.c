@@ -11,8 +11,8 @@ int main(void) {
         printf("Enter roll, name and marks for student %d: ",i+1);
         scanf("%d %39s %f",&s[i].roll,s[i].name,&s[i].marks);
     }
-    printf("\\nRoll  Name                 Marks\\n");
+    printf("\nRoll  Name                 Marks\n");
     for(i=0;i<3;i++)
-        printf("%-5d %-20s %.2f\\n",s[i].roll,s[i].name,s[i].marks);
+        printf("%-5d %-20s %.2f\n",s[i].roll,s[i].name,s[i].marks);
     return 0;
 }
