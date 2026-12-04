@@ -5,7 +5,7 @@ int main(void) {
     printf("Enter a non-negative integer: ");
     scanf("%d", &n);
     if (n < 0) {
-        printf("Invalid input\\n");
+        printf("Invalid input\n");
         return 0;
     }
     original = n;
@@ -19,7 +19,7 @@ int main(void) {
         sum += power;
         temp /= 10;
     } while (temp != 0);
-    if (sum == original) printf("%d is an Armstrong number\\n", original);
-    else printf("%d is not an Armstrong number\\n", original);
+    if (sum == original) printf("%d is an Armstrong number\n", original);
+    else printf("%d is not an Armstrong number\n", original);
     return 0;
 }
