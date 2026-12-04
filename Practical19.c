@@ -13,6 +13,6 @@ int main(void) {
     printf("Prime numbers: ");
     for (i=low; i<=high; i++)
         if (isPrime(i)) printf("%d ", i);
-    printf("\\n");
+    printf("\n");
     return 0;
 }
