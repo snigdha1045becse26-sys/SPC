@@ -4,9 +4,9 @@ int main(void) {
     float percentage = 86.5f;
     char grade = 'A';
     const int semester = 1;
-    printf("Age = %d\\n", age);
-    printf("Percentage = %.1f\\n", percentage);
-    printf("Grade = %c\\n", grade);
-    printf("Semester = %d\\n", semester);
+    printf("Age = %d\n", age);
+    printf("Percentage = %.1f\n", percentage);
+    printf("Grade = %c\n", grade);
+    printf("Semester = %d\n", semester);
     return 0;
 }
