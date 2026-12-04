@@ -11,7 +11,7 @@ int main(void) {
         count++;
         temp /= 10;
     } while (temp != 0);
-    printf("Digits = %d\\n", count);
-    printf("Reverse = %lld\\n", reverse * sign);
+    printf("Digits = %d\n", count);
+    printf("Reverse = %lld\n", reverse * sign);
     return 0;
 }
