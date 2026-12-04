@@ -16,6 +16,6 @@ int main(void) {
         }
     }
     if (!found) printf("None");
-    printf("\\n");
+    printf("\n");
     return 0;
 }
