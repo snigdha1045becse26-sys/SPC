@@ -8,6 +8,6 @@ int main(void) {
     scanf("%f %f",&c2.real,&c2.imag);
     sum.real=c1.real+c2.real;
     sum.imag=c1.imag+c2.imag;
-    printf("Sum = %.2f + (%.2f)i\\n",sum.real,sum.imag);
+    printf("Sum = %.2f + (%.2f)i\n",sum.real,sum.imag);
     return 0;
 }
