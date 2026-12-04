@@ -8,6 +8,6 @@ int main(void) {
         sum += i;
         i++;
     }
-    printf("Sum = %lld\\n", sum);
+    printf("Sum = %lld\n", sum);
     return 0;
 }
