@@ -3,6 +3,6 @@
 int main(void) {
     float radius = 5.0f;
     float area = PI * radius * radius;
-    printf("Area = %.2f\\n", area);
+    printf("Area = %.2f\n", area);
     return 0;
 }
