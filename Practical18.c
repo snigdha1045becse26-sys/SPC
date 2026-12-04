@@ -6,22 +6,22 @@ int main(void) {
         printf("%d ", a);
         next = a+b; a=b; b=next;
     }
-    printf("\\nEnter N: ");
+    printf("\nEnter N: ");
     scanf("%d", &n);
     for (i=1; i<=n; i++) {
         if (i%2 != 0) continue;
         sum += i;
     }
-    printf("Sum of even numbers = %d\\n", sum);
+    printf("Sum of even numbers = %d\n", sum);
     for (i=1; i<=5; i++) {
         if (i==4) break;
         printf("%d ", i);
     }
-    printf("\\n");
+    printf("\n");
     i=1;
 again:
     if (i>3) goto done;
-    printf("goto: %d\\n", i++);
+    printf("goto: %d\n", i++);
     goto again;
 done:
     return 0;
