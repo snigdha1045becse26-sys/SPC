@@ -11,6 +11,6 @@ int main(void) {
         first = second;
         second = next;
     }
-    printf("\\n");
+    printf("\n");
     return 0;
 }
