@@ -7,8 +7,8 @@ int main(void) {
     printf("Enter three integers: ");
     scanf("%d %d %d", &a, &b, &c);
     greatest = (a>b) ? ((a>c)?a:c) : ((b>c)?b:c);
-    printf("Greatest = %d\\n", greatest);
-    printf("Integer as float = %.2f\\n", converted);
-    printf("Character = %c; code = %d\\n", letter, (int)letter);
+    printf("Greatest = %d\n", greatest);
+    printf("Integer as float = %.2f\n", converted);
+    printf("Character = %c; code = %d\n", letter, (int)letter);
     return 0;
 }
