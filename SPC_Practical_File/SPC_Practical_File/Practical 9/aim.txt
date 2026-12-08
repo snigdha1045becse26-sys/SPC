@@ -1,0 +1,27 @@
+PRACTICAL 9
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Snigdha Gupta
+Roll No.    : 2610991045
+Email       : snigdha1045.becse26@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Evaluate the given equations
+
+Aim / Objective:
+  Write a program to evaluate each of the following equations. (i) V = u + at. (ii) S = ut+1/2at² (iii) T=2*a+√b+9c (iv) H=√b²+p²
+
+Concept Used:
+  Operator precedence, associativity and mathematical expressions.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h, math.h, ctype.h, string.h)
+
+Files in This Folder:
+  Practical_9.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_9.c -o Practical_9
+  .\Practical_9
